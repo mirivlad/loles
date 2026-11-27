@@ -307,3 +307,9 @@ SCORM и H5P добавляются там же, где остальные ма�
 Шаги показывают позицию в последовательности, а не подтверждённое
 завершение обучения. Полноценное прохождение тестов, а также runtime
 SCORM/H5P с записью результатов развиваются отдельно.
+
+## Поддержать разработчика / Support development
+
+Если проект оказался полезен, вы можете добровольно поддержать его развитие. / If this project is useful to you, you can voluntarily support its development.
+
+[![Угостить разработчика кофе / Buy me a coffee](https://img.shields.io/badge/Support-Buy%20me%20a%20coffee-7055a5?style=flat-square&logo=buymeacoffee&logoColor=white)](https://mirv.top/support/)
